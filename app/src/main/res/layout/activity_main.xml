@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="@color/bg_color">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Хотеева Полина"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/my_color"
+        android:layout_marginBottom="32dp"/>
+
+    <ImageView
+        android:layout_width="146dp"
+        android:layout_height="291dp"
+        android:layout_marginBottom="32dp"
+        android:contentDescription="Фото студента"
+        android:src="@drawable/svetik" />
+
+    <!-- Описание -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="На следующем экране будет написана моя характеристика"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Кнопка перехода -->
+    <Button
+        android:id="@+id/nextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Узнать характеристику"
+        android:backgroundTint="@color/my_color"/>
+
+</LinearLayout>
